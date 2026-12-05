@@ -1,5 +1,5 @@
 {
- "dernier_tau": 1796464800000000000,
+ "dernier_tau": 1796468400000000000,
  "envoyees": [
   "S1-L-H1-1795766400",
   "S1-L-H1-1796137200",
@@ -72,6 +72,7 @@
   "S2-L-H1-1795932000",
   "S2-L-H1-1796184000",
   "S2-L-H1-1796202000",
+  "S2-L-H1-1796468400",
   "S2-L-H2-1794528000",
   "S2-L-H2-1795046400",
   "S2-L-H2-1795096800",
@@ -82,7 +83,7 @@
   "S2-L-H4-1796241600"
  ],
  "facteur_volume": 0.9999999999999984,
- "derniere_verification": "2026-12-05 10:52 UTC",
+ "derniere_verification": "2026-12-05 11:07 UTC",
  "source": "Coinalyze · Binance perp",
  "telegram_ok": true
 }
